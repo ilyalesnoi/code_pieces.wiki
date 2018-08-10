@@ -1,0 +1,1 @@
+[стилистика оформления доксиген](https://github.com/ilyalesnoi/code_pieces/wiki/How-to-Write-Doxygen-Doc-Comments)
